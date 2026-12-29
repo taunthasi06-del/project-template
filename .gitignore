@@ -1,0 +1,22 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Môi trường và bí mật
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Trình soạn thảo
+.vscode/
+.idea/
